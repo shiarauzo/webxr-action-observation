@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c0e12" />
+    <title>Observar o practicar</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="canvas-host"></div>
+    <div id="fps" class="hidden" aria-live="off">72</div>
+    <div id="task-hud" class="hidden">
+      <span id="hud-line"></span>
+    </div>
+    <button id="btn-enter-vr" class="vr-btn hidden" type="button">Entrar a VR</button>
+    <button id="btn-ready" class="vr-btn hidden" type="button">Estoy lista</button>
+    <button id="btn-stop-record" class="vr-btn hidden" type="button">Parar y guardar</button>
+
+    <section id="panel" class="panel">
+      <div class="card" id="view"></div>
+    </section>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

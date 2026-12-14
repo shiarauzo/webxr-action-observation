@@ -1,0 +1,25 @@
+{
+  "name": "webxr-action-observation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Planned WebXR study: does observation teach the what and the how, or only the goal?",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:analysis": "python3 -m pytest analysis/tests -q"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}
